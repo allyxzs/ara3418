@@ -1,0 +1,33 @@
+{
+ "n": 3418,
+ "name": "Peppers Soil Mixer",
+ "function": "mixes soil for pepper plants by volume: compost, drainage material, base soil and cost",
+ "palette": "#fb923c",
+ "layout": "split",
+ "port": 34180,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 34 #fb923c34 60 38 92 52 104 #fb923c66 92 72 60 66 34Z\" fill=\"#fb923c\"/><path d=\"M44 34 #fb923c52 24 64 24 70 30\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\"/></svg>"
+}
